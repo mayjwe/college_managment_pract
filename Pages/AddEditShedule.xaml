@@ -1,0 +1,42 @@
+﻿<Page x:Class="college_managment_pract.Pages.AddEditShedule"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:college_managment_pract.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Добавить/Редактировать расписание" Background="White">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="200"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Width="300">
+            <TextBlock Text="Группа"/>
+            <ComboBox Name="cbStudyGroup" DisplayMemberPath="title" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Дисциплина"/>
+            <ComboBox Name="cbDiscipline" DisplayMemberPath="title" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Преподаватель"/>
+            <ComboBox Name="cbTeacher" DisplayMemberPath="last_name" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Аудитория"/>
+            <ComboBox Name="cbClassroom" DisplayMemberPath="number" Margin="0,0,0,10"/>
+
+            <TextBlock Text="День недели"/>
+            <ComboBox Name="cbDayWeek" DisplayMemberPath="title" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Время"/>
+            <TextBox Name="txtTime" Margin="0,0,0,10"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnSave" Content="Сохранить" Click="btnSave_Click" Width="100" Margin="0,0,5,0"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>

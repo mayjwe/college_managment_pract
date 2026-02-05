@@ -1,0 +1,37 @@
+﻿<Page x:Class="college_managment_pract.Pages.AddEditClassroom"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:college_managment_pract.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Добавить/Редактировать аудиторию" Background="White">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="200"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Width="300">
+            <TextBlock Text="Номер аудитории"/>
+            <TextBox Name="txtNumber" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Вместимость"/>
+            <TextBox Name="txtQuantityMax" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Тип аудитории"/>
+            <ComboBox Name="cbTypeClassroom" DisplayMemberPath="title" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Оборудование"/>
+            <ComboBox Name="cbEquipment" DisplayMemberPath="title" Margin="0,0,0,10"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnSave" Content="Сохранить" Click="btnSave_Click" Width="100" Margin="0,0,5,0"/>
+                <Button x:Name="btnDelete" Content="Удалить" Click="btnDelete_Click" Width="100" Margin="5,0,0,0"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>
